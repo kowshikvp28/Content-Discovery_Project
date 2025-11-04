@@ -16,6 +16,8 @@ public class ApiException extends RuntimeException {
         this.status = status;
     }
 
+    
+
     /**
      * Constructs a new API exception with the specified status, message, and cause.
      * @param status The HTTP status code to return.
